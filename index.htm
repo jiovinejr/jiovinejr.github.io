@@ -591,13 +591,22 @@
 
       const projects = ref([
         {
+          title: 'Produce Inventory & Receipt Tracking',
+          description: 'Full-stack app replacing spreadsheet inventory for a wholesale produce business. Features AI receipt scanning via Google Vertex AI, multi-location counts, real-time sync across devices, returns and vendor tracking, and Google OAuth with role-based access. Deployed on Cloud Run with CI/CD.',
+          tags: ['TypeScript', 'React', 'Hono', 'PostgreSQL', 'Drizzle', 'Zod', 'Google Cloud', 'Vertex AI'],
+          link: 'https://github.com/jiovinejr/iovine-inventory',
+          demo: null,
+          type: 'Full-Stack App',
+          wip: false
+        },
+        {
           title: 'Web-Based Order Processing System',
-          description: 'Full-stack app modernizing wholesale produce order workflows. Features OAuth2 via Google Cloud, role-based permissions, real-time order updates, automated PDF generation, and planned QuickBooks API integration.',
-          tags: ['Java', 'Spring Boot', 'Vue.js', 'Vuetify', 'PostgreSQL', 'Google Cloud', 'OAuth2'],
+          description: 'Full-stack app that replaced an Excel/VBA workflow for wholesale produce orders, cutting order time from up to an hour to about 5 minutes. Features Google OAuth2 with role-based permissions, emailed-order intake via Gmail and Pub/Sub, real-time order updates, and automated PDF generation. Two Python agents on local PCs connect it to the warehouse: a Flask print agent that prints weight-based box labels on Brother printers, and a QuickBooks Desktop agent that turns completed orders into invoices through the qbXML SDK.',
+          tags: ['Java', 'Spring Boot', 'Vue.js', 'Vuetify', 'PostgreSQL', 'Python', 'Flask', 'QuickBooks SDK', 'Google Cloud', 'OAuth2'],
           link: 'https://github.com/jiovinejr/ShipFullStack',
           demo: null,
           type: 'Full-Stack App',
-          wip: true
+          wip: false
         },
         {
           title: 'QR Code Referral Signup System',
@@ -656,23 +665,23 @@
       ]);
 
       const skillCategories = ref([
-        {
-          title: 'Languages',
-          skills: ['Java', 'Python', 'JavaScript', 'HTML / CSS', 'SQL', 'VBA']
-        },
-        {
-          title: 'Frameworks & Platforms',
-          skills: ['Spring Boot', 'Vue.js', 'Vuetify', 'Google Apps Script', 'Netlify', 'Google Cloud']
-        },
-        {
-          title: 'Databases & APIs',
-          skills: ['PostgreSQL', 'Google Sheets (as DB)', 'RESTful APIs', 'OAuth2', 'Gmail API', 'Google Drive API']
-        },
-        {
-          title: 'Tools & Practices',
-          skills: ['Git / GitHub', 'IntelliJ IDEA', 'Role-Based Access Control', 'Unit & Integration Testing (JUnit)', 'Responsive Design', 'E/R Diagrams']
-        }
-      ]);
+  {
+    title: 'Languages',
+    skills: ['Java', 'TypeScript', 'JavaScript', 'Python', 'SQL', 'HTML / CSS']
+  },
+  {
+    title: 'Frameworks & Libraries',
+    skills: ['Spring Boot', 'React', 'Vue.js', 'Hono', 'Flask', 'TanStack Query', 'Tailwind CSS', 'Vuetify']
+  },
+  {
+    title: 'Data, Cloud & APIs',
+    skills: ['PostgreSQL', 'Supabase', 'Firebase', 'Drizzle ORM', 'Google Cloud Run', 'Google Pub/Sub', 'Docker', 'Vertex AI (Gemini)', 'RESTful APIs']
+  },
+  {
+    title: 'Tools & Practices',
+    skills: ['Git / GitHub', 'CI/CD (GitHub Actions)', 'OAuth2 & Role-Based Access', 'Row-Level Security', 'Unit & Integration Testing (JUnit)', 'AI-Assisted Dev (Claude Code, Copilot)', 'Data Modeling']
+  }
+]);
 
       onMounted(() => {
         const observer = new IntersectionObserver(
